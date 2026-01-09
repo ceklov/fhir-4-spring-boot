@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.cascade.fhir</groupId>
+        <artifactId>fhir-4-spring-boot</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>fhir-api-service</artifactId>
+    <packaging>jar</packaging>
+
+    <name>fhir-api-service</name>
+    <description>Service layer for business logic and validation</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.cascade.fhir</groupId>
+            <artifactId>fhir-api-core</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>ca.uhn.hapi.fhir</groupId>
+            <artifactId>hapi-fhir-server</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>ca.uhn.hapi.fhir</groupId>
+            <artifactId>hapi-fhir-validation-resources-r4</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>
