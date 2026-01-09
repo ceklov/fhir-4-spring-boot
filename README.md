@@ -6,15 +6,15 @@ This project provides a FHIR-compliant REST API using Spring Boot that implement
 
 ### FHIR Version
 
-- HL7 FHIR R4 (4.0.x)
+- [HL7 FHIR R4 (4.0.x)](https://hl7.org/fhir/R4/index.html)
 
 ### Resources
 
-- Patient
-- Practitioner
-- Organization
 - Encounter
 - Observation
+- Organization
+- Patient
+- Practitioner
 
 ### FHIR REST Interactions
 
@@ -26,14 +26,16 @@ This project provides a FHIR-compliant REST API using Spring Boot that implement
 
 ### Search Parameters
 
-- **Patient**: `name`, `family`, `given`, `identifier`
-- **Observation**: `code`, `subject`, `date`
 - **Encounter**: `subject`, `date`
+- **Observation**: `code`, `subject`, `date`
+- **Organization**: `name`
+- **Patient**: `name`, `family`, `given`, `identifier`
+- **Practitioner**: `name`
 
 ## Architecture
 
 - Spring Boot layered architecture (controller / service / repository)
-- HAPI FHIR R4 for models and validation
+- [HAPI FHIR](https://hapifhir.io/) for models and validation
 - In-memory H2 database for persistence
 
 ## How to Run Locally
